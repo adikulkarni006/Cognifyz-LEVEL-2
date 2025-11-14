@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Front-end Frameworks</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+     <style>
+        .section {
+            padding: 3rem 1.5rem;
+        }
+        .card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            height: 100%;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        .card-image img {
+            transition: transform 0.5s ease;
+        }
+        .card:hover .card-image img {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+<section class="section">
+        <div class="container">
+            <h1 class="title is-2 has-text-centered">Responsive Card Grid</h1>
+            <p class="subtitle is-5 has-text-centered mb-6">Built with Bulma CSS Framework</p>
+
+            <div class="columns is-multiline">
+<!-- Card 1 -->
+    <div class="column is-4">
+        <div class="card">
+            <div class="card-image">
+                <figure class="image is-4by3">
+                    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4" alt="Mountain landscape">
+                </figure>
+            </div>
+    <div class="card-content">
+            <div class="media">
+                <div class="media-content">
+                    <p class="title is-4">Mountain Adventure</p>
+                    <p class="subtitle is-6">Explore the peaks</p>
+                </div>
+            </div>
+                <div class="content">
+                    <p>Experience the breathtaking beauty of mountain landscapes. Perfect for hikers and nature enthusiasts.</p>
+                    <span class="tag is-primary">Outdoors</span>
+                        <br>
+                    <time datetime="2025-01-15">Jan 15, 2025</time>
+                </div>
+            </div>
+        </div>
+    </div>
+<!-- Card 2 -->
+    <div class="column is-4">
+        <div class="card">
+            <div class="card-image">
+                <figure class="image is-4by3">
+                    <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470" alt="Lakeside views">
+                </figure>
+            </div>
+    <div class="card-content">
+            <div class="media">
+                <div class="media-content">
+                    <p class="title is-4">Lakeside Retreat</p>
+                    <p class="subtitle is-6">Peaceful water</p>
+                </div>
+            </div>
+                <div class="content">
+                    <p>Relax by the serene waters of pristine lakes. A perfect getaway for those seeking tranquility..</p>
+                    <span class="tag is-primary">Relaxation</span>
+                        <br>
+                    <time datetime="2025-02-20">Feb 20, 2025</time>
+                </div>
+            </div>
+        </div>
+    </div>
+<!-- Card 3 -->
+    <div class="column is-4">
+        <div class="card">
+            <div class="card-image">
+                <figure class="image is-4by3">
+                    <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e" alt="Forest path">
+                </figure>
+            </div>
+    <div class="card-content">
+            <div class="media">
+                <div class="media-content">
+                    <p class="title is-4">Forest Exploration</p>
+                    <p class="subtitle is-6">Discover the wild</p>
+                </div>
+            </div>
+                <div class="content">
+                    <p>Wander through ancient forests and discover hidden trails. An immersive experience for nature lovers..</p>
+                    <span class="tag is-primary">Hiking</span>
+                        <br>
+                    <time datetime="2025-03-25">March 25, 2025</time>
+                </div>
+            </div>
+        </div>
+    </div>
+<!-- Card 4 -->
+    <div class="column is-4">
+        <div class="card">
+            <div class="card-image">
+                <figure class="image is-4by3">
+                    <img src="https://images.unsplash.com/photo-1505118380757-91f5f5632de0" alt="Coastal view">
+                </figure>
+            </div>
+    <div class="card-content">
+            <div class="media">
+                <div class="media-content">
+                    <p class="title is-4">Coastal Journey</p>
+                    <p class="subtitle is-6">Ocean adventures</p>
+                </div>
+            </div>
+                <div class="content">
+                    <p>Follow the coastline and discover hidden coves and dramatic cliffs. Perfect for beach lovers.</p>
+                    <span class="tag is-primary">Beach</span>
+                        <br>
+                    <time datetime="2025-04-30">April 30, 2025</time>
+                </div>
+            </div>
+        </div>
+    </div>
+<!-- Card 5 -->
+    <div class="column is-4">
+        <div class="card">
+            <div class="card-image">
+                <figure class="image is-4by3">
+                    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4" alt="Sunset view">
+                </figure>
+            </div>
+    <div class="card-content">
+            <div class="media">
+                <div class="media-content">
+                    <p class="title is-4">Golden Hour</p>
+                    <p class="subtitle is-6">Magical sunset</p>
+                </div>
+            </div>
+                <div class="content">
+                    <p>Witness the magical transformation of landscapes during golden hour. A photographer's dream</p>
+                    <span class="tag is-primary">Photography</span>
+                        <br>
+                    <time datetime="2025-05-15">May 15, 2025</time>
+                </div>
+            </div>
+        </div>
+    </div>
+<!-- Card 6 -->
+    <div class="column is-4">
+        <div class="card">
+            <div class="card-image">
+                <figure class="image is-4by3">
+                    <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba" alt="Night sky">
+                </figure>
+            </div>
+    <div class="card-content">
+            <div class="media">
+                <div class="media-content">
+                    <p class="title is-4">Starry Nights</p>
+                    <p class="subtitle is-6">Celestial wonders</p>
+                </div>
+            </div>
+                <div class="content">
+                    <p>Gaze at the infinite cosmos from remote locations with minimal light pollution. An unforgettable experience.</p>
+                    <span class="tag is-primary">Astronomy</span>
+                        <br>
+                    <time datetime="2025-12-31">Dec 31, 2025</time>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+</html>

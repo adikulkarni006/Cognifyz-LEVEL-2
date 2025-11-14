@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Design</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <header>
+        <div class="header-container">
+            <div class="logo">ResponsiveSite</div>
+<!-- Hamburger Menu Toggle -->
+ <input type="checkbox" id="nav-toggle">
+            <label for="nav-toggle" class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+<!-- Desktop Navigation -->
+ <nav class="nav-desktop">
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Portfolio</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+ <!-- Mobile Navigation -->
+  <nav class="nav-mobile">
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Portfolio</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Welcome to Our Responsive Website</h1>
+            <p>This page demonstrates responsive design principles and adapts to different screen sizes using CSS media queries.</p>
+            <a href="#" class="btn">Learn More</a>
+        </section>
+
+        <section class="content-grid">
+<!-- Cards -->
+            <div class="card">
+                <div class="card-img">Image 1</div>
+                <div class="card-content">
+                    <h3>Responsive Design</h3>
+                    <p>Our layouts work on any device, big or small, providing an optimal viewing experience.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-img">Image 2</div>
+                <div class="card-content">
+                    <h3>Mobile First</h3>
+                    <p>We design with mobile devices in mind first, then scale up for larger screens.</p>
+                </div>
+            </div>
+
+             <div class="card">
+                <div class="card-img">Image 3</div>
+                <div class="card-content">
+                    <h3>Performance</h3>
+                    <p>Fast loading times and smooth interactions are prioritized across all devices.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <h6>&copy; 2025 Responsive Design adi. All rights reserved.</h6>
+    </footer>
+</body>
+</html>
